@@ -1,0 +1,1 @@
+FRC is a national robotics competition. It is widly known as one of the hardest robotics competitions.
